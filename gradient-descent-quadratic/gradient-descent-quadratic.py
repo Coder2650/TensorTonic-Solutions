@@ -4,10 +4,7 @@ def gradient_descent_quadratic(a: float, b: float, c: float, x0: float, lr: floa
     """
     x = x0
     for i in range(steps):
-        x = x - lr*derivative(a, b, x)
+        x = x - lr*(2*a*x + b)
 
     return x
-
-def derivative(a: float, b: float, x: float) -> float:
-    return 2*a*x + b
     
